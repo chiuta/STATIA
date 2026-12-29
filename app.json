@@ -1,0 +1,330 @@
+{
+  "id": "statia",
+  "name": "STAȚIA",
+  "tagline": "unde e cea mai apropiată stație",
+  "singular": "Stație",
+  "icon": "🚏",
+  "color": "#00838f",
+  "data": "https://chiuta.ro/vatra-date/statia/",
+  "tag": "vatra-statia",
+  "version": "0.6.0",
+  "fields": {
+    "highway": "Tip",
+    "railway": "Tip",
+    "amenity": "Tip",
+    "route_ref": "Linii (după OSM)",
+    "shelter": "Adăpost",
+    "bench": "Bancă",
+    "tactile_paving": "Pavaj tactil",
+    "wheelchair": "Acces cu scaun rulant",
+    "operator": "Operator"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "bus_stop": "stație de autobuz sau troleibuz",
+    "tram_stop": "stație de tramvai",
+    "bus_station": "autogară",
+    "station": "stație de metrou"
+  },
+  "reports": {
+    "ok": "✅ E în regulă",
+    "closed": "🚧 Suspendată sau mutată",
+    "gone": "❓ Nu mai există"
+  },
+  "bad": [
+    "closed",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "shelter",
+      "tag": "shelter",
+      "value": "yes",
+      "label": "⛱️ Cu adăpost"
+    },
+    {
+      "id": "bench",
+      "tag": "bench",
+      "value": "yes",
+      "label": "🪑 Cu bancă"
+    },
+    {
+      "id": "wheel",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibilă"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "where the nearest stop is",
+      "singular": "Stop",
+      "fields": {
+        "highway": "Type",
+        "railway": "Type",
+        "amenity": "Type",
+        "route_ref": "Lines (per OSM)",
+        "shelter": "Shelter",
+        "bench": "Bench",
+        "tactile_paving": "Tactile paving",
+        "wheelchair": "Wheelchair access",
+        "operator": "Operator"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "bus_stop": "bus or trolleybus stop",
+        "tram_stop": "tram stop",
+        "bus_station": "bus station",
+        "station": "metro station"
+      },
+      "reports": {
+        "ok": "✅ All fine",
+        "closed": "🚧 Suspended or moved",
+        "gone": "❓ Gone"
+      },
+      "filters": {
+        "shelter": "⛱️ With shelter",
+        "bench": "🪑 With bench",
+        "wheel": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "hol a legközelebbi megálló",
+      "singular": "Megálló",
+      "fields": {
+        "highway": "Típus",
+        "railway": "Típus",
+        "amenity": "Típus",
+        "route_ref": "Járatok (OSM szerint)",
+        "shelter": "Esőbeálló",
+        "bench": "Pad",
+        "tactile_paving": "Vakvezető burkolat",
+        "wheelchair": "Kerekesszékkel",
+        "operator": "Üzemeltető"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "bus_stop": "busz- vagy trolimegálló",
+        "tram_stop": "villamosmegálló",
+        "bus_station": "buszpályaudvar",
+        "station": "metróállomás"
+      },
+      "reports": {
+        "ok": "✅ Rendben",
+        "closed": "🚧 Szünetel vagy áthelyezték",
+        "gone": "❓ Megszűnt"
+      },
+      "filters": {
+        "shelter": "⛱️ Esőbeállóval",
+        "bench": "🪑 Paddal",
+        "wheel": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "wo die nächste Haltestelle ist",
+      "singular": "Haltestelle",
+      "fields": {
+        "highway": "Art",
+        "railway": "Art",
+        "amenity": "Art",
+        "route_ref": "Linien (laut OSM)",
+        "shelter": "Wartehäuschen",
+        "bench": "Sitzbank",
+        "tactile_paving": "Blindenleitsystem",
+        "wheelchair": "Rollstuhlzugang",
+        "operator": "Betreiber"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "bus_stop": "Bus- oder O-Bus-Haltestelle",
+        "tram_stop": "Straßenbahnhaltestelle",
+        "bus_station": "Busbahnhof",
+        "station": "U-Bahn-Station"
+      },
+      "reports": {
+        "ok": "✅ In Ordnung",
+        "closed": "🚧 Gesperrt oder verlegt",
+        "gone": "❓ Nicht mehr da"
+      },
+      "filters": {
+        "shelter": "⛱️ Mit Unterstand",
+        "bench": "🪑 Mit Bank",
+        "wheel": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "où est l’arrêt le plus proche",
+      "singular": "Arrêt",
+      "fields": {
+        "highway": "Type",
+        "railway": "Type",
+        "amenity": "Type",
+        "route_ref": "Lignes (selon OSM)",
+        "shelter": "Abri",
+        "bench": "Banc",
+        "tactile_paving": "Bandes podotactiles",
+        "wheelchair": "Accès fauteuil",
+        "operator": "Exploitant"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "bus_stop": "arrêt de bus ou trolleybus",
+        "tram_stop": "arrêt de tram",
+        "bus_station": "gare routière",
+        "station": "station de métro"
+      },
+      "reports": {
+        "ok": "✅ Tout va bien",
+        "closed": "🚧 Suspendu ou déplacé",
+        "gone": "❓ N’existe plus"
+      },
+      "filters": {
+        "shelter": "⛱️ Avec abri",
+        "bench": "🪑 Avec banc",
+        "wheel": "♿ Accessible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde e stația?",
+      "lead": "Stații de autobuz, troleibuz, tramvai și metrou din România, așa cum sunt marcate în OpenStreetMap.",
+      "cards": [
+        [
+          "⛱️",
+          "Adăpost și bancă",
+          "Filtre pentru stații cu adăpost, bancă sau acces cu scaun rulant, unde sunt marcate."
+        ],
+        [
+          "🚧",
+          "Stație mutată?",
+          "Raportezi dintr-o apăsare că o stație e suspendată, mutată sau dispărută."
+        ]
+      ],
+      "faq": [
+        [
+          "Arată orarul sau când vine autobuzul?",
+          "Nu. Pentru orare și trasee, vezi operatorul de transport local."
+        ],
+        [
+          "Lipsește o stație?",
+          "Se poate: datele din OpenStreetMap sunt incomplete. O poți adăuga pe hartă."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where is the stop?",
+      "lead": "Bus, trolleybus, tram and metro stops in Romania, as tagged in OpenStreetMap.",
+      "cards": [
+        [
+          "⛱️",
+          "Shelter and bench",
+          "Filters for stops with a shelter, bench or wheelchair access, where tagged."
+        ],
+        [
+          "🚧",
+          "Stop moved?",
+          "Report with one tap that a stop is suspended, moved or gone."
+        ]
+      ],
+      "faq": [
+        [
+          "Does it show timetables or live arrivals?",
+          "No. For timetables and routes, check the local transport operator."
+        ],
+        [
+          "Is a stop missing?",
+          "Possibly: OpenStreetMap data is incomplete. You can add it on the map."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol a megálló?",
+      "lead": "Romániai busz-, troli-, villamos- és metrómegállók az OpenStreetMap jelölései szerint.",
+      "cards": [
+        [
+          "⛱️",
+          "Beálló és pad",
+          "Szűrő esőbeállós, pados vagy akadálymentes megállókra, ahol ez jelölve van."
+        ],
+        [
+          "🚧",
+          "Áthelyezték?",
+          "Egy koppintással jelentheted, ha a megálló szünetel, átkerült vagy megszűnt."
+        ]
+      ],
+      "faq": [
+        [
+          "Mutat menetrendet vagy érkezést?",
+          "Nem. A menetrendet a helyi közlekedési szolgáltatónál nézd meg."
+        ],
+        [
+          "Hiányzik egy megálló?",
+          "Előfordulhat: az OpenStreetMap adatai hiányosak. Hozzáadhatod a térképen."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo ist die Haltestelle?",
+      "lead": "Bus-, O-Bus-, Tram- und U-Bahn-Haltestellen in Rumänien laut OpenStreetMap.",
+      "cards": [
+        [
+          "⛱️",
+          "Unterstand und Bank",
+          "Filter für Haltestellen mit Unterstand, Bank oder Rollstuhlzugang, soweit erfasst."
+        ],
+        [
+          "🚧",
+          "Haltestelle verlegt?",
+          "Mit einem Tipp melden, dass sie gesperrt, verlegt oder verschwunden ist."
+        ]
+      ],
+      "faq": [
+        [
+          "Gibt es Fahrpläne oder Ankunftszeiten?",
+          "Nein. Fahrpläne und Linien beim örtlichen Verkehrsbetrieb prüfen."
+        ],
+        [
+          "Fehlt eine Haltestelle?",
+          "Möglich: Die OpenStreetMap-Daten sind unvollständig. Du kannst sie auf der Karte ergänzen."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où est l’arrêt ?",
+      "lead": "Arrêts de bus, trolleybus, tram et métro en Roumanie selon OpenStreetMap.",
+      "cards": [
+        [
+          "⛱️",
+          "Abri et banc",
+          "Filtres pour les arrêts avec abri, banc ou accès fauteuil, quand c’est indiqué."
+        ],
+        [
+          "🚧",
+          "Arrêt déplacé ?",
+          "Signalez d’un geste un arrêt suspendu, déplacé ou disparu."
+        ]
+      ],
+      "faq": [
+        [
+          "Y a-t-il les horaires ou les passages ?",
+          "Non. Consultez l’opérateur de transport local."
+        ],
+        [
+          "Un arrêt manque ?",
+          "C’est possible : les données OpenStreetMap sont incomplètes. Vous pouvez l’ajouter."
+        ]
+      ]
+    }
+  }
+}
