@@ -1,0 +1,60 @@
+{
+ "tagline": "eñ yaqın toqtav qayda",
+ "singular": "Toqtav",
+ "fields": {
+  "highway": "Çeşit",
+  "railway": "Çeşit",
+  "amenity": "Çeşit",
+  "route_ref": "Yönelişler (OSM boyunca)",
+  "shelter": "Saçaq",
+  "bench": "Skemle",
+  "tactile_paving": "Taktil yol",
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "operator": "İşletici"
+ },
+ "reports": {
+  "ok": "✅ Er şey yahşı",
+  "closed": "🚧 Toqtatılğan yaki köçürilgen",
+  "gone": "❓ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Toqtav qayda?",
+  "lead": "Romaniyada avtobus, trolleybus, tramvay ve metro toqtavları, OpenStreetMap'te belgilengeni kibi.",
+  "cards": [
+   [
+    "⛱️",
+    "Saçaq ve skemle",
+    "Saçaqlı, skemleli yaki tegerekli kürsünen irişimli toqtavlar süzgüçi, belgilengen yerde."
+   ],
+   [
+    "🚧",
+    "Toqtav köçürildimi?",
+    "Toqtavnıñ toqtatılğanını, köçürilgenini yaki yoq olğanını bir basuvnen bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Cedvel yaki canlı kelüv vaqtını kösteremi?",
+    "Yoq. Cedvel ve yönelişler içün yerli ulaştırma şirketine baq."
+   ],
+   [
+    "Bir toqtav eksikmi?",
+    "Mümkün: OpenStreetMap malümatı tolu degil. Onı haritağa qoşıp olasıñ."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "bus_stop": "avtobus yaki trolleybus toqtavı",
+  "tram_stop": "tramvay toqtavı",
+  "bus_station": "avtovokzal",
+  "station": "metro stantsiyası"
+ },
+ "filters": {
+  "shelter": "⛱️ Saçaqlı",
+  "bench": "🪑 Skemleli",
+  "wheel": "♿ İrişimli"
+ }
+}

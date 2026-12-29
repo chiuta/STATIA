@@ -1,0 +1,60 @@
+{
+ "tagline": "kie estas la plej proksima haltejo",
+ "singular": "Haltejo",
+ "fields": {
+  "highway": "Speco",
+  "railway": "Speco",
+  "amenity": "Speco",
+  "route_ref": "Linioj (laŭ OSM)",
+  "shelter": "Ŝirmejo",
+  "bench": "Benko",
+  "tactile_paving": "Palpebla pavimo",
+  "wheelchair": "Rulseĝa aliro",
+  "operator": "Funkciiganto"
+ },
+ "reports": {
+  "ok": "✅ Ĉio en ordo",
+  "closed": "🚧 Suspendita aŭ movita",
+  "gone": "❓ Malaperis"
+ },
+ "landing": {
+  "headline": "Kie estas la haltejo?",
+  "lead": "Haltejoj de aŭtobusoj, trolebusoj, tramoj kaj metroo en Rumanio, kiel markite en OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Ŝirmejo kaj benko",
+    "Filtriloj por haltejoj kun ŝirmejo, benko aŭ rulseĝa aliro, kie markite."
+   ],
+   [
+    "🚧",
+    "Ĉu haltejo movita?",
+    "Raportu per unu tuŝo, ke haltejo estas suspendita, movita aŭ malaperis."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu ĝi montras horarojn aŭ realtempajn alvenojn?",
+    "Ne. Pri horaroj kaj itineroj demandu la lokan transportfirmaon."
+   ],
+   [
+    "Ĉu iu haltejo mankas?",
+    "Eble: la datumoj de OpenStreetMap estas nekompletaj. Vi povas aldoni ĝin sur la mapo."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "bus_stop": "haltejo de aŭtobuso aŭ trolebuso",
+  "tram_stop": "tramhaltejo",
+  "bus_station": "aŭtobusstacio",
+  "station": "metrostacio"
+ },
+ "filters": {
+  "shelter": "⛱️ Kun ŝirmejo",
+  "bench": "🪑 Kun benko",
+  "wheel": "♿ Alirebla"
+ }
+}

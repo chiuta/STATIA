@@ -1,0 +1,60 @@
+{
+ "tagline": "ubi sit statio proxima",
+ "singular": "Statio",
+ "fields": {
+  "highway": "Genus",
+  "railway": "Genus",
+  "amenity": "Genus",
+  "route_ref": "Lineae (secundum OSM)",
+  "shelter": "Tectum",
+  "bench": "Scamnum",
+  "tactile_paving": "Pavimentum tactile",
+  "wheelchair": "Aditus sellae rotatili",
+  "operator": "Curator"
+ },
+ "reports": {
+  "ok": "✅ Omnia bene",
+  "closed": "🚧 Intermissa aut mota",
+  "gone": "❓ Sublata"
+ },
+ "landing": {
+  "headline": "Ubi est statio?",
+  "lead": "Stationes laophororum, trolleybus, ferriviae urbanae et subterraneae in Romania, ut in OpenStreetMap notantur.",
+  "cards": [
+   [
+    "⛱️",
+    "Tectum et scamnum",
+    "Cribra stationum cum tecto, scamno aut aditu sellae rotatili, ubi notata."
+   ],
+   [
+    "🚧",
+    "Statio mota?",
+    "Uno tactu nuntia stationem intermissam, motam aut sublatam esse."
+   ]
+  ],
+  "faq": [
+   [
+    "Ostenditne horaria aut adventus praesentes?",
+    "Minime. Horaria et itinera apud vectorem localem quaere."
+   ],
+   [
+    "Deestne statio?",
+    "Fieri potest: data OpenStreetMap imperfecta sunt. In tabula eam addere potes."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "bus_stop": "statio laophori aut trolleybus",
+  "tram_stop": "statio ferriviae urbanae",
+  "bus_station": "statio centralis laophororum",
+  "station": "statio subterranea"
+ },
+ "filters": {
+  "shelter": "⛱️ Cum tecto",
+  "bench": "🪑 Cum scamno",
+  "wheel": "♿ Pervium"
+ }
+}

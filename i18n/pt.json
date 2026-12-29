@@ -1,0 +1,60 @@
+{
+ "tagline": "onde fica a paragem mais próxima",
+ "singular": "Paragem",
+ "fields": {
+  "highway": "Tipo",
+  "railway": "Tipo",
+  "amenity": "Tipo",
+  "route_ref": "Linhas (segundo o OSM)",
+  "shelter": "Abrigo",
+  "bench": "Banco",
+  "tactile_paving": "Pavimento tátil",
+  "wheelchair": "Acesso em cadeira de rodas",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Tudo bem",
+  "closed": "🚧 Suspensa ou mudada",
+  "gone": "❓ Já não existe"
+ },
+ "landing": {
+  "headline": "Onde é a paragem?",
+  "lead": "Paragens de autocarro, trólei, elétrico e metro na Roménia, tal como marcadas no OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Abrigo e banco",
+    "Filtros para paragens com abrigo, banco ou acesso em cadeira de rodas, quando marcados."
+   ],
+   [
+    "🚧",
+    "Paragem mudada?",
+    "Reporta com um toque que uma paragem foi suspensa, mudada ou removida."
+   ]
+  ],
+  "faq": [
+   [
+    "Mostra horários ou chegadas em tempo real?",
+    "Não. Para horários e percursos, consulta o operador de transportes local."
+   ],
+   [
+    "Falta uma paragem?",
+    "É possível: os dados do OpenStreetMap estão incompletos. Podes adicioná-la no mapa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "bus_stop": "paragem de autocarro ou trólei",
+  "tram_stop": "paragem de elétrico",
+  "bus_station": "terminal rodoviário",
+  "station": "estação de metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Com abrigo",
+  "bench": "🪑 Com banco",
+  "wheel": "♿ Acessível"
+ }
+}

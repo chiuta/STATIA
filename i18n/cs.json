@@ -1,0 +1,60 @@
+{
+ "tagline": "kde je nejbližší zastávka",
+ "singular": "Zastávka",
+ "fields": {
+  "highway": "Typ",
+  "railway": "Typ",
+  "amenity": "Typ",
+  "route_ref": "Linky (podle OSM)",
+  "shelter": "Přístřešek",
+  "bench": "Lavička",
+  "tactile_paving": "Hmatová dlažba",
+  "wheelchair": "Přístup na vozíku",
+  "operator": "Provozovatel"
+ },
+ "reports": {
+  "ok": "✅ Vše v pořádku",
+  "closed": "🚧 Zrušená dočasně nebo přesunutá",
+  "gone": "❓ Zmizela"
+ },
+ "landing": {
+  "headline": "Kde je zastávka?",
+  "lead": "Zastávky autobusů, trolejbusů, tramvají a metra v Rumunsku podle značení v OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Přístřešek a lavička",
+    "Filtry pro zastávky s přístřeškem, lavičkou nebo přístupem na vozíku, pokud je to vyznačeno."
+   ],
+   [
+    "🚧",
+    "Přesunutá zastávka?",
+    "Jedním klepnutím nahlaste, že je zastávka dočasně zrušená, přesunutá nebo zmizela."
+   ]
+  ],
+  "faq": [
+   [
+    "Ukazuje jízdní řády nebo aktuální příjezdy?",
+    "Ne. Jízdní řády a trasy najdete u místního dopravce."
+   ],
+   [
+    "Chybí zastávka?",
+    "Je to možné: data OpenStreetMap jsou neúplná. Můžete ji na mapě přidat."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "bus_stop": "zastávka autobusu nebo trolejbusu",
+  "tram_stop": "tramvajová zastávka",
+  "bus_station": "autobusové nádraží",
+  "station": "stanice metra"
+ },
+ "filters": {
+  "shelter": "⛱️ S přístřeškem",
+  "bench": "🪑 S lavičkou",
+  "wheel": "♿ Bezbariérové"
+ }
+}

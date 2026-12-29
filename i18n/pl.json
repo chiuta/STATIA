@@ -1,0 +1,60 @@
+{
+ "tagline": "gdzie jest najbliższy przystanek",
+ "singular": "Przystanek",
+ "fields": {
+  "highway": "Typ",
+  "railway": "Typ",
+  "amenity": "Typ",
+  "route_ref": "Linie (wg OSM)",
+  "shelter": "Wiata",
+  "bench": "Ławka",
+  "tactile_paving": "Ścieżka dotykowa",
+  "wheelchair": "Dostęp dla wózków",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Wszystko gra",
+  "closed": "🚧 Zawieszony lub przeniesiony",
+  "gone": "❓ Zniknął"
+ },
+ "landing": {
+  "headline": "Gdzie jest przystanek?",
+  "lead": "Przystanki autobusowe, trolejbusowe, tramwajowe i stacje metra w Rumunii, tak jak oznaczono je w OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Wiata i ławka",
+    "Filtry dla przystanków z wiatą, ławką lub dostępem dla wózków, jeśli oznaczono."
+   ],
+   [
+    "🚧",
+    "Przystanek przeniesiony?",
+    "Zgłoś jednym dotknięciem, że przystanek jest zawieszony, przeniesiony lub zniknął."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy pokazuje rozkłady lub przyjazdy na żywo?",
+    "Nie. Rozkłady i trasy sprawdź u lokalnego przewoźnika."
+   ],
+   [
+    "Brakuje przystanku?",
+    "To możliwe: dane OpenStreetMap są niekompletne. Możesz go dodać na mapie."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "bus_stop": "przystanek autobusowy lub trolejbusowy",
+  "tram_stop": "przystanek tramwajowy",
+  "bus_station": "dworzec autobusowy",
+  "station": "stacja metra"
+ },
+ "filters": {
+  "shelter": "⛱️ Z wiatą",
+  "bench": "🪑 Z ławką",
+  "wheel": "♿ Dostępne"
+ }
+}

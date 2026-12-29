@@ -1,0 +1,60 @@
+{
+ "tagline": "kaj si o maj paśutno ačhipen",
+ "singular": "Ačhipen",
+ "fields": {
+  "highway": "Tipo",
+  "railway": "Tipo",
+  "amenity": "Tipo",
+  "route_ref": "Lìnie (pala OSM)",
+  "shelter": "Garavimasqo than",
+  "bench": "Bènka",
+  "tactile_paving": "Taktilno drom",
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Sa laććhe",
+  "closed": "🚧 Ačhado vaj cirdino",
+  "gone": "❓ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj si o ačhipen?",
+  "lead": "Autobusosqe, trolejbusosqe, tramvajosqe thaj metrosqe ačhimata ande Rumùnia, sar si markome ande OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Garavimasqo than thaj bènka",
+    "Filtrur vaś ačhimata garavimasqe thaneça, bènkaça vaj aresipen rotenqe skaminesa, kaj si markome."
+   ],
+   [
+    "🚧",
+    "O ačhipen cirdino?",
+    "Phen jekhe pićimnaça kaj jekh ačhipen si ačhado, cirdino vaj maj naj."
+   ]
+  ],
+  "faq": [
+   [
+    "Sikavel programo vaj kana avel o autobùzo?",
+    "Na. Vaś programo thaj droma, puć o lokàlno transportosqo operatori."
+   ],
+   [
+    "Falil jekh ačhipen?",
+    "Śaj: e OpenStreetMap datură naj pherde. Śaj thos les pe harta."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "bus_stop": "autobusosqo vaj trolejbusosqo ačhipen",
+  "tram_stop": "tramvajosqo ačhipen",
+  "bus_station": "autobusosqi stàcia",
+  "station": "metrosqi stàcia"
+ },
+ "filters": {
+  "shelter": "⛱️ Garavimasqe thaneça",
+  "bench": "🪑 Bènkaça",
+  "wheel": "♿ Aresimasqo"
+ }
+}

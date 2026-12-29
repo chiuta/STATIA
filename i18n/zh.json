@@ -1,0 +1,60 @@
+{
+ "tagline": "最近的站点在哪里",
+ "singular": "站点",
+ "fields": {
+  "highway": "类型",
+  "railway": "类型",
+  "amenity": "类型",
+  "route_ref": "线路（据 OSM）",
+  "shelter": "候车亭",
+  "bench": "长椅",
+  "tactile_paving": "盲道",
+  "wheelchair": "轮椅通行",
+  "operator": "运营方"
+ },
+ "reports": {
+  "ok": "✅ 一切正常",
+  "closed": "🚧 停用或迁移",
+  "gone": "❓ 没了"
+ },
+ "landing": {
+  "headline": "车站在哪儿？",
+  "lead": "罗马尼亚的公交、无轨电车、有轨电车和地铁站点（按 OpenStreetMap 标注）。",
+  "cards": [
+   [
+    "⛱️",
+    "候车亭和长椅",
+    "按候车亭、长椅或轮椅通行筛选站点（以标注为准）。"
+   ],
+   [
+    "🚧",
+    "站点迁移了？",
+    "一键报告站点停用、迁移或消失。"
+   ]
+  ],
+  "faq": [
+   [
+    "显示时刻表或实时到站吗？",
+    "不显示。时刻表和线路请查询当地公交运营方。"
+   ],
+   [
+    "少了某个站点？",
+    "有可能：OpenStreetMap 数据不完整。您可以在地图上添加。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "bus_stop": "公交或无轨电车站",
+  "tram_stop": "有轨电车站",
+  "bus_station": "汽车站",
+  "station": "地铁站"
+ },
+ "filters": {
+  "shelter": "⛱️ 有候车亭",
+  "bench": "🪑 有长椅",
+  "wheel": "♿ 无障碍"
+ }
+}

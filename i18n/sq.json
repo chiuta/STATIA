@@ -1,0 +1,60 @@
+{
+ "tagline": "ku është ndalesa më e afërt",
+ "singular": "Ndalesë",
+ "fields": {
+  "highway": "Lloji",
+  "railway": "Lloji",
+  "amenity": "Lloji",
+  "route_ref": "Linjat (sipas OSM)",
+  "shelter": "Strehë",
+  "bench": "Stol",
+  "tactile_paving": "Shtrim taktil",
+  "wheelchair": "Qasje me karrocë",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Gjithçka mirë",
+  "closed": "🚧 Pezulluar ose zhvendosur",
+  "gone": "❓ S'ekziston më"
+ },
+ "landing": {
+  "headline": "Ku është ndalesa?",
+  "lead": "Ndalesa autobusi, trolejbusi, tramvaji dhe metroje në Rumani, siç janë shënuar në OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Strehë dhe stol",
+    "Filtra për ndalesat me strehë, stol ose qasje me karrocë, aty ku janë shënuar."
+   ],
+   [
+    "🚧",
+    "U zhvendos ndalesa?",
+    "Raporto me një prekje që një ndalesë është pezulluar, zhvendosur ose zhdukur."
+   ]
+  ],
+  "faq": [
+   [
+    "A tregon orare ose mbërritje në kohë reale?",
+    "Jo. Për oraret dhe linjat, pyet operatorin e transportit lokal."
+   ],
+   [
+    "Mungon një ndalesë?",
+    "Ndoshta: të dhënat e OpenStreetMap janë të paplota. Mund ta shtosh në hartë."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "bus_stop": "ndalesë autobusi ose trolejbusi",
+  "tram_stop": "ndalesë tramvaji",
+  "bus_station": "stacion autobusësh",
+  "station": "stacion metroje"
+ },
+ "filters": {
+  "shelter": "⛱️ Me strehë",
+  "bench": "🪑 Me stol",
+  "wheel": "♿ Me qasje"
+ }
+}

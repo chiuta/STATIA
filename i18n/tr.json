@@ -1,0 +1,60 @@
+{
+ "tagline": "en yakın durak nerede",
+ "singular": "Durak",
+ "fields": {
+  "highway": "Tür",
+  "railway": "Tür",
+  "amenity": "Tür",
+  "route_ref": "Hatlar (OSM'ye göre)",
+  "shelter": "Kapalı durak",
+  "bench": "Bank",
+  "tactile_paving": "Hissedilebilir yüzey",
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "operator": "İşletmeci"
+ },
+ "reports": {
+  "ok": "✅ Sorun yok",
+  "closed": "🚧 İptal ya da taşındı",
+  "gone": "❓ Artık yok"
+ },
+ "landing": {
+  "headline": "Durak nerede?",
+  "lead": "Romanya'daki otobüs, troleybüs, tramvay ve metro durakları, OpenStreetMap'te etiketlendiği gibi.",
+  "cards": [
+   [
+    "⛱️",
+    "Sundurma ve bank",
+    "Etiketlendiği yerlerde sundurmalı, banklı ya da tekerlekli sandalyeye uygun durak filtreleri."
+   ],
+   [
+    "🚧",
+    "Durak taşınmış mı?",
+    "Bir durağın iptal edildiğini, taşındığını ya da kalktığını tek dokunuşla bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Sefer saatlerini ya da canlı varışları gösterir mi?",
+    "Hayır. Saatler ve güzergâhlar için yerel toplu taşıma işletmecisine bak."
+   ],
+   [
+    "Bir durak eksik mi?",
+    "Olabilir: OpenStreetMap verileri eksiktir. Haritaya ekleyebilirsin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "bus_stop": "otobüs ya da troleybüs durağı",
+  "tram_stop": "tramvay durağı",
+  "bus_station": "otogar",
+  "station": "metro istasyonu"
+ },
+ "filters": {
+  "shelter": "⛱️ Sundurmalı",
+  "bench": "🪑 Banklı",
+  "wheel": "♿ Erişilebilir"
+ }
+}

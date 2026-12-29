@@ -1,0 +1,60 @@
+{
+ "tagline": "dov’è la fermata più vicina",
+ "singular": "Fermata",
+ "fields": {
+  "highway": "Tipo",
+  "railway": "Tipo",
+  "amenity": "Tipo",
+  "route_ref": "Linee (secondo OSM)",
+  "shelter": "Pensilina",
+  "bench": "Panchina",
+  "tactile_paving": "Percorso tattile",
+  "wheelchair": "Accesso in carrozzina",
+  "operator": "Gestore"
+ },
+ "reports": {
+  "ok": "✅ Tutto a posto",
+  "closed": "🚧 Soppressa o spostata",
+  "gone": "❓ Sparita"
+ },
+ "landing": {
+  "headline": "Dov’è la fermata?",
+  "lead": "Fermate di autobus, filobus, tram e metropolitana in Romania, come indicate in OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Pensilina e panchina",
+    "Filtri per fermate con pensilina, panchina o accesso in carrozzina, dove indicati."
+   ],
+   [
+    "🚧",
+    "Fermata spostata?",
+    "Segnala con un tocco che una fermata è soppressa, spostata o sparita."
+   ]
+  ],
+  "faq": [
+   [
+    "Mostra orari o arrivi in tempo reale?",
+    "No. Per orari e percorsi, consulta l’azienda di trasporto locale."
+   ],
+   [
+    "Manca una fermata?",
+    "È possibile: i dati di OpenStreetMap sono incompleti. Puoi aggiungerla sulla mappa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "bus_stop": "fermata di autobus o filobus",
+  "tram_stop": "fermata del tram",
+  "bus_station": "autostazione",
+  "station": "stazione della metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Con pensilina",
+  "bench": "🪑 Con panchina",
+  "wheel": "♿ Accessibile"
+ }
+}
