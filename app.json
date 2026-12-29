@@ -7,7 +7,7 @@
   "color": "#00838f",
   "data": "https://chiuta.ro/vatra-date/statia/",
   "tag": "vatra-statia",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "fields": {
     "highway": "Tip",
     "railway": "Tip",
