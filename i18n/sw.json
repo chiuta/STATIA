@@ -1,0 +1,60 @@
+{
+ "tagline": "kituo cha basi kilicho karibu kiko wapi",
+ "singular": "Kituo",
+ "fields": {
+  "highway": "Aina",
+  "railway": "Aina",
+  "amenity": "Aina",
+  "route_ref": "Njia (kwa mujibu wa OSM)",
+  "shelter": "Banda",
+  "bench": "Benchi",
+  "tactile_paving": "Vigae vya kuongoza kwa mguso",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "operator": "Mwendeshaji"
+ },
+ "reports": {
+  "ok": "✅ Kila kitu sawa",
+  "closed": "🚧 Kimesitishwa au kimehamishwa",
+  "gone": "❓ Imetoweka"
+ },
+ "landing": {
+  "headline": "Kituo kiko wapi?",
+  "lead": "Vituo vya basi, basi la umeme, tramu na metro nchini Romania, kama vilivyowekwa katika OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Banda na benchi",
+    "Vichujio vya vituo vyenye banda, benchi au ufikiaji wa kiti cha magurudumu, pale vimewekwa."
+   ],
+   [
+    "🚧",
+    "Kituo kimehamishwa?",
+    "Ripoti kwa mguso mmoja kwamba kituo kimesitishwa, kimehamishwa au kimetoweka."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, inaonyesha ratiba au muda wa kuwasili moja kwa moja?",
+    "Hapana. Kwa ratiba na njia, uliza kampuni ya usafiri ya eneo."
+   ],
+   [
+    "Kuna kituo kinachokosekana?",
+    "Inawezekana: data ya OpenStreetMap si kamili. Unaweza kukiongeza kwenye ramani."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "bus_stop": "kituo cha basi au basi la umeme",
+  "tram_stop": "kituo cha tramu",
+  "bus_station": "stendi kuu ya basi",
+  "station": "kituo cha metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Chenye banda",
+  "bench": "🪑 Chenye benchi",
+  "wheel": "♿ Inafikika"
+ }
+}
