@@ -1,0 +1,60 @@
+{
+ "tagline": "kung nasaan ang pinakamalapit na hintuan",
+ "singular": "Hintuan",
+ "fields": {
+  "highway": "Uri",
+  "railway": "Uri",
+  "amenity": "Uri",
+  "route_ref": "Mga linya (ayon sa OSM)",
+  "shelter": "Silungan",
+  "bench": "Bangko",
+  "tactile_paving": "Tactile paving",
+  "wheelchair": "Access sa wheelchair",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Maayos ang lahat",
+  "closed": "🚧 Suspendido o inilipat",
+  "gone": "❓ Wala na"
+ },
+ "landing": {
+  "headline": "Nasaan ang hintuan?",
+  "lead": "Mga hintuan ng bus, trolleybus, tram at metro sa Romania, ayon sa pagkaka-tag sa OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Silungan at bangko",
+    "Mga filter para sa hintuang may silungan, bangko o access sa wheelchair, kung naka-tag."
+   ],
+   [
+    "🚧",
+    "Inilipat ang hintuan?",
+    "Iulat sa isang tap na ang hintuan ay suspendido, inilipat o wala na."
+   ]
+  ],
+  "faq": [
+   [
+    "Nagpapakita ba ito ng iskedyul o live na pagdating?",
+    "Hindi. Para sa iskedyul at ruta, alamin sa lokal na operator ng transportasyon."
+   ],
+   [
+    "May kulang na hintuan?",
+    "Posible: hindi kumpleto ang datos ng OpenStreetMap. Maaari mo itong idagdag sa mapa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "bus_stop": "hintuan ng bus o trolleybus",
+  "tram_stop": "hintuan ng tram",
+  "bus_station": "terminal ng bus",
+  "station": "estasyon ng metro"
+ },
+ "filters": {
+  "shelter": "⛱️ May silungan",
+  "bench": "🪑 May bangko",
+  "wheel": "♿ Accessible"
+ }
+}

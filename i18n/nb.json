@@ -1,0 +1,60 @@
+{
+ "tagline": "hvor nærmeste holdeplass er",
+ "singular": "Stoppested",
+ "fields": {
+  "highway": "Type",
+  "railway": "Type",
+  "amenity": "Type",
+  "route_ref": "Linjer (ifølge OSM)",
+  "shelter": "Leskur",
+  "bench": "Benk",
+  "tactile_paving": "Ledelinjer",
+  "wheelchair": "Rullestoltilgang",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Alt i orden",
+  "closed": "🚧 Innstilt eller flyttet",
+  "gone": "❓ Borte"
+ },
+ "landing": {
+  "headline": "Hvor er holdeplassen?",
+  "lead": "Holdeplasser for buss, trolleybuss, trikk og T-bane i Romania, slik de er merket i OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Leskur og benk",
+    "Filtre for holdeplasser med leskur, benk eller rullestoltilgang, der det er merket."
+   ],
+   [
+    "🚧",
+    "Holdeplassen flyttet?",
+    "Meld fra med ett trykk om at en holdeplass er innstilt, flyttet eller borte."
+   ]
+  ],
+  "faq": [
+   [
+    "Viser den rutetider eller sanntidsankomster?",
+    "Nei. Sjekk rutetider og ruter hos det lokale kollektivselskapet."
+   ],
+   [
+    "Mangler en holdeplass?",
+    "Kanskje: dataene i OpenStreetMap er ufullstendige. Du kan legge den inn på kartet."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "bus_stop": "holdeplass for buss eller trolleybuss",
+  "tram_stop": "trikkeholdeplass",
+  "bus_station": "busstasjon",
+  "station": "T-banestasjon"
+ },
+ "filters": {
+  "shelter": "⛱️ Med leskur",
+  "bench": "🪑 Med benk",
+  "wheel": "♿ Tilgjengelig"
+ }
+}
