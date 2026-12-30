@@ -1,0 +1,60 @@
+{
+ "tagline": "trạm dừng gần nhất ở đâu",
+ "singular": "Điểm dừng",
+ "fields": {
+  "highway": "Loại",
+  "railway": "Loại",
+  "amenity": "Loại",
+  "route_ref": "Tuyến (theo OSM)",
+  "shelter": "Nhà chờ",
+  "bench": "Ghế băng",
+  "tactile_paving": "Gạch dẫn đường",
+  "wheelchair": "Lối cho xe lăn",
+  "operator": "Đơn vị vận hành"
+ },
+ "reports": {
+  "ok": "✅ Mọi thứ ổn",
+  "closed": "🚧 Tạm ngưng hoặc đã dời",
+  "gone": "❓ Biến mất"
+ },
+ "landing": {
+  "headline": "Trạm ở đâu?",
+  "lead": "Trạm xe buýt, xe điện bánh hơi, tàu điện và metro ở Romania, theo gắn thẻ trên OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Nhà chờ và ghế",
+    "Bộ lọc trạm có nhà chờ, ghế hoặc lối cho xe lăn, nơi được gắn thẻ."
+   ],
+   [
+    "🚧",
+    "Trạm đã dời?",
+    "Báo bằng một chạm rằng trạm tạm ngưng, đã dời hoặc mất."
+   ]
+  ],
+  "faq": [
+   [
+    "Có hiện lịch chạy hay giờ đến trực tiếp không?",
+    "Không. Lịch và lộ trình hãy xem ở đơn vị vận tải địa phương."
+   ],
+   [
+    "Thiếu trạm nào đó?",
+    "Có thể: dữ liệu OpenStreetMap chưa đầy đủ. Bạn có thể thêm trạm lên bản đồ."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "bus_stop": "trạm xe buýt hoặc xe điện bánh hơi",
+  "tram_stop": "trạm tàu điện",
+  "bus_station": "bến xe buýt",
+  "station": "ga metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Có nhà chờ",
+  "bench": "🪑 Có ghế",
+  "wheel": "♿ Dễ tiếp cận"
+ }
+}
