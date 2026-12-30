@@ -1,0 +1,60 @@
+{
+ "tagline": "di mana halte terdekat",
+ "singular": "Persinggahan",
+ "fields": {
+  "highway": "Jenis",
+  "railway": "Jenis",
+  "amenity": "Jenis",
+  "route_ref": "Rute (menurut OSM)",
+  "shelter": "Naungan",
+  "bench": "Bangku",
+  "tactile_paving": "Ubin pemandu",
+  "wheelchair": "Akses kursi roda",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Baik-baik saja",
+  "closed": "🚧 Ditangguhkan atau dipindah",
+  "gone": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Di mana haltenya?",
+  "lead": "Halte bus, bus listrik, trem, dan stasiun metro di Rumania, sebagaimana ditandai di OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Naungan dan bangku",
+    "Filter halte dengan naungan, bangku, atau akses kursi roda, bila ditandai."
+   ],
+   [
+    "🚧",
+    "Halte dipindah?",
+    "Laporkan dengan satu ketukan bahwa halte ditangguhkan, dipindah, atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah menampilkan jadwal atau kedatangan langsung?",
+    "Tidak. Untuk jadwal dan rute, tanyakan operator angkutan setempat."
+   ],
+   [
+    "Ada halte yang tidak muncul?",
+    "Mungkin: data OpenStreetMap tidak lengkap. Anda bisa menambahkannya di peta."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "bus_stop": "halte bus atau bus listrik",
+  "tram_stop": "halte trem",
+  "bus_station": "terminal bus",
+  "station": "stasiun metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Ada naungan",
+  "bench": "🪑 Ada bangku",
+  "wheel": "♿ Dapat diakses"
+ }
+}
