@@ -1,0 +1,60 @@
+{
+ "tagline": "di mana perhentian terdekat",
+ "singular": "Hentian",
+ "fields": {
+  "highway": "Jenis",
+  "railway": "Jenis",
+  "amenity": "Jenis",
+  "route_ref": "Laluan (menurut OSM)",
+  "shelter": "Pondok",
+  "bench": "Bangku",
+  "tactile_paving": "Jubin taktil",
+  "wheelchair": "Akses kerusi roda",
+  "operator": "Pengendali"
+ },
+ "reports": {
+  "ok": "✅ Semua baik",
+  "closed": "🚧 Digantung atau dipindahkan",
+  "gone": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Di mana perhentiannya?",
+  "lead": "Perhentian bas, bas troli, trem dan metro di Romania, seperti ditandakan di OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Pondok dan bangku",
+    "Penapis perhentian berpondok, berbangku atau berakses kerusi roda, jika ditandakan."
+   ],
+   [
+    "🚧",
+    "Perhentian dipindahkan?",
+    "Laporkan dengan satu ketikan bahawa ia digantung, dipindahkan atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah jadual atau ketibaan langsung dipaparkan?",
+    "Tidak. Untuk waktu dan laluan, semak dengan syarikat pengangkutan tempatan."
+   ],
+   [
+    "Ada perhentian yang tiada?",
+    "Mungkin: data OpenStreetMap tidak lengkap. Anda boleh menambahnya ke peta."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "bus_stop": "perhentian bas atau bas troli",
+  "tram_stop": "perhentian trem",
+  "bus_station": "terminal bas",
+  "station": "stesen metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Berpondok",
+  "bench": "🪑 Berbangku",
+  "wheel": "♿ Mudah diakses"
+ }
+}
