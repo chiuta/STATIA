@@ -1,0 +1,60 @@
+{
+ "tagline": "gdje je najbliže stajalište",
+ "singular": "Stajalište",
+ "fields": {
+  "highway": "Vrsta",
+  "railway": "Vrsta",
+  "amenity": "Vrsta",
+  "route_ref": "Linije (prema OSM)",
+  "shelter": "Nadstrešnica",
+  "bench": "Klupa",
+  "tactile_paving": "Taktilne staze",
+  "wheelchair": "Pristup za invalidska kolica",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Sve u redu",
+  "closed": "🚧 Obustavljeno ili premješteno",
+  "gone": "❓ Nema više"
+ },
+ "landing": {
+  "headline": "Gdje je stajalište?",
+  "lead": "Autobuska, trolejbuska, tramvajska i metro stajališta u Rumuniji, kako su označena u OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Nadstrešnica i klupa",
+    "Filteri za stajališta s nadstrešnicom, klupom ili pristupom za invalidska kolica, gdje je označeno."
+   ],
+   [
+    "🚧",
+    "Stajalište premješteno?",
+    "Jednim dodirom prijavite da je stajalište obustavljeno, premješteno ili uklonjeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li prikazuje red vožnje ili dolaske uživo?",
+    "Ne. Za red vožnje i rute provjerite kod lokalnog prijevoznika."
+   ],
+   [
+    "Da li neko stajalište nedostaje?",
+    "Moguće: podaci u OpenStreetMap su nepotpuni. Možete ga dodati na karti."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "bus_stop": "autobusko ili trolejbusko stajalište",
+  "tram_stop": "tramvajsko stajalište",
+  "bus_station": "autobuska stanica",
+  "station": "metro stanica"
+ },
+ "filters": {
+  "shelter": "⛱️ Sa nadstrešnicom",
+  "bench": "🪑 Sa klupom",
+  "wheel": "♿ Pristupačno"
+ }
+}

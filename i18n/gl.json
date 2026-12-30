@@ -1,0 +1,60 @@
+{
+ "tagline": "onde está a parada máis próxima",
+ "singular": "Parada",
+ "fields": {
+  "highway": "Tipo",
+  "railway": "Tipo",
+  "amenity": "Tipo",
+  "route_ref": "Liñas (segundo OSM)",
+  "shelter": "Marquesiña",
+  "bench": "Banco",
+  "tactile_paving": "Pavimento podotáctil",
+  "wheelchair": "Acceso en cadeira de rodas",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Todo ben",
+  "closed": "🚧 Suspendida ou trasladada",
+  "gone": "❓ Desaparecida"
+ },
+ "landing": {
+  "headline": "Onde está a parada?",
+  "lead": "Paradas de autobús, trolebús, tranvía e metro de Romanía, segundo están etiquetadas en OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Marquesiña e banco",
+    "Filtros para paradas con marquesiña, banco ou acceso en cadeira de rodas, onde estea etiquetado."
+   ],
+   [
+    "🚧",
+    "Trasladaron a parada?",
+    "Comunica cun toque que unha parada está suspendida, trasladada ou xa non existe."
+   ]
+  ],
+  "faq": [
+   [
+    "Amosa horarios ou chegadas en directo?",
+    "Non. Para horarios e percorridos, consulta o operador de transporte local."
+   ],
+   [
+    "Falta unha parada?",
+    "Posiblemente: os datos de OpenStreetMap están incompletos. Podes engadila no mapa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "bus_stop": "parada de autobús ou trolebús",
+  "tram_stop": "parada de tranvía",
+  "bus_station": "estación de autobuses",
+  "station": "estación de metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Con marquesiña",
+  "bench": "🪑 Con banco",
+  "wheel": "♿ Accesible"
+ }
+}

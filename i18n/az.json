@@ -1,0 +1,60 @@
+{
+ "tagline": "ən yaxın dayanacağın yeri",
+ "singular": "Dayanacaq",
+ "fields": {
+  "highway": "Növ",
+  "railway": "Növ",
+  "amenity": "Növ",
+  "route_ref": "Marşrutlar (OSM üzrə)",
+  "shelter": "Talvar",
+  "bench": "Skamya",
+  "tactile_paving": "Taktil döşəmə",
+  "wheelchair": "Əlil arabası ilə giriş",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Hər şey qaydasındadır",
+  "closed": "🚧 Fəaliyyəti dayandırılıb və ya köçürülüb",
+  "gone": "❓ Yoxdur"
+ },
+ "landing": {
+  "headline": "Dayanacaq haradadır?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi avtobus, trolleybus, tramvay və metro dayanacaqları.",
+  "cards": [
+   [
+    "⛱️",
+    "Talvar və skamya",
+    "Talvarı, skamyası və ya əlil arabası ilə girişi olan dayanacaqlar üçün filtrlər, qeyd edildiyi yerlərdə."
+   ],
+   [
+    "🚧",
+    "Dayanacaq köçürülüb?",
+    "Dayanacağın fəaliyyətinin dayandırıldığını, köçürüldüyünü və ya yox olduğunu bir toxunuşla bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Hərəkət cədvəli və ya canlı gəliş vaxtları göstərilirmi?",
+    "Xeyr. Cədvəl və marşrutlar üçün yerli nəqliyyat operatoruna baxın."
+   ],
+   [
+    "Bir dayanacaq çatışmır?",
+    "Ola bilər: OpenStreetMap məlumatı natamamdır. Onu xəritəyə əlavə edə bilərsiniz."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "bus_stop": "avtobus və ya trolleybus dayanacağı",
+  "tram_stop": "tramvay dayanacağı",
+  "bus_station": "avtovağzal",
+  "station": "metro stansiyası"
+ },
+ "filters": {
+  "shelter": "⛱️ Talvarlı",
+  "bench": "🪑 Skamyalı",
+  "wheel": "♿ Əlçatan"
+ }
+}

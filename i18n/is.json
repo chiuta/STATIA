@@ -1,0 +1,60 @@
+{
+ "tagline": "hvar næsta stoppistöð er",
+ "singular": "Áningarstaður",
+ "fields": {
+  "highway": "Tegund",
+  "railway": "Tegund",
+  "amenity": "Tegund",
+  "route_ref": "Leiðir (samkv. OSM)",
+  "shelter": "Biðskýli",
+  "bench": "Bekkur",
+  "tactile_paving": "Leiðarlínur",
+  "wheelchair": "Hjólastólaaðgengi",
+  "operator": "Rekstraraðili"
+ },
+ "reports": {
+  "ok": "✅ Allt í lagi",
+  "closed": "🚧 Lögð niður tímabundið eða færð",
+  "gone": "❓ Horfið"
+ },
+ "landing": {
+  "headline": "Hvar er stoppistöðin?",
+  "lead": "Stoppistöðvar strætisvagna, vagnabíla, sporvagna og neðanjarðarlesta í Rúmeníu, eins og þær eru merktar í OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Biðskýli og bekkur",
+    "Síur fyrir stoppistöðvar með biðskýli, bekk eða hjólastólaaðgengi, þar sem það er merkt."
+   ],
+   [
+    "🚧",
+    "Var stoppistöðin færð?",
+    "Tilkynntu með einni snertingu að stoppistöð sé tímabundið lokuð, færð eða horfin."
+   ]
+  ],
+  "faq": [
+   [
+    "Sýnir það tímatöflur eða komutíma í rauntíma?",
+    "Nei. Kannaðu tímatöflur og leiðir hjá almenningssamgöngufyrirtæki svæðisins."
+   ],
+   [
+    "Vantar stoppistöð?",
+    "Mögulega: gögn OpenStreetMap eru ófullkomin. Þú getur bætt henni á kortið."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "bus_stop": "stoppistöð strætó eða vagnabíls",
+  "tram_stop": "sporvagnastöð",
+  "bus_station": "rútumiðstöð",
+  "station": "neðanjarðarlestarstöð"
+ },
+ "filters": {
+  "shelter": "⛱️ Með skýli",
+  "bench": "🪑 Með bekk",
+  "wheel": "♿ Aðgengilegt"
+ }
+}

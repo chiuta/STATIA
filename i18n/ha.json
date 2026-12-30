@@ -1,0 +1,60 @@
+{
+ "tagline": "inda tasha mafi kusa take",
+ "singular": "Wurin tsayawa",
+ "fields": {
+  "highway": "Iri",
+  "railway": "Iri",
+  "amenity": "Iri",
+  "route_ref": "Layuka (bisa OSM)",
+  "shelter": "Rumfa",
+  "bench": "Benci",
+  "tactile_paving": "Shimfiɗar jagora ta taɓawa",
+  "wheelchair": "Shigar keken guragu",
+  "operator": "Mai gudanarwa"
+ },
+ "reports": {
+  "ok": "✅ Komai lafiya",
+  "closed": "🚧 An dakatar ko an matsar",
+  "gone": "❓ Ya ɓace"
+ },
+ "landing": {
+  "headline": "Ina tashar take?",
+  "lead": "Tashoshin bas, trolleybus, tram da metro a Romania, kamar yadda aka yi musu alama a OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Rumfa da benci",
+    "Matata na tashoshi masu rumfa, benci ko shigar keken guragu, inda aka yi alama."
+   ],
+   [
+    "🚧",
+    "An matsar da tasha?",
+    "Ba da rahoto da dannawa ɗaya cewa an dakatar da tasha, an matsar da ita ko ta ɓace."
+   ]
+  ],
+  "faq": [
+   [
+    "Yana nuna jadawali ko isowa kai tsaye?",
+    "A'a. Don jadawali da hanyoyi, tambayi kamfanin sufuri na yankin."
+   ],
+   [
+    "Akwai tashar da ba ta nan?",
+    "Mai yiwuwa: bayanan OpenStreetMap ba su cika ba. Za ka iya ƙara ta a taswira."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "bus_stop": "tashar bas ko trolleybus",
+  "tram_stop": "tashar tram",
+  "bus_station": "babbar tashar bas",
+  "station": "tashar metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Mai rumfa",
+  "bench": "🪑 Mai benci",
+  "wheel": "♿ Ana iya shiga"
+ }
+}

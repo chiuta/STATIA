@@ -1,0 +1,60 @@
+{
+ "tagline": "ibi tí ibùdókọ̀ tó súnmọ́ jù wà",
+ "singular": "Ibi ìdúró",
+ "fields": {
+  "highway": "Irú",
+  "railway": "Irú",
+  "amenity": "Irú",
+  "route_ref": "Àwọn ìlà ọkọ̀ (gẹ́gẹ́ bí OSM)",
+  "shelter": "Ibi ààbò kúrò lọ́wọ́ òjò",
+  "bench": "Ìjókòó gígùn",
+  "tactile_paving": "Ilẹ̀ atọ́nà tí a lè fọwọ́bà",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "operator": "Olùṣàkóso"
+ },
+ "reports": {
+  "ok": "✅ Gbogbo rẹ̀ dára",
+  "closed": "🚧 A dá a dúró tàbí a gbé e",
+  "gone": "❓ Kò sí mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni ibùdókọ̀ wà?",
+  "lead": "Àwọn ibùdókọ̀ bọ́ọ̀sì, trolleybus, tramu àti metro ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Ibi ààbò àti ìjókòó",
+    "Àwọn asẹ́ fún ibùdókọ̀ tó ní ibi ààbò, ìjókòó tàbí ìwọlé fún kẹ̀kẹ́ arọ, níbi tí a sàmì sí i."
+   ],
+   [
+    "🚧",
+    "Ṣé a ti gbé ibùdókọ̀?",
+    "Jábọ̀ pẹ̀lú ìtẹ̀ kan pé a dá ibùdókọ̀ kan dúró, a gbé e tàbí kò sí mọ́."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé ó ń fi ìlànà àkókò tàbí àkókò dídé ojú-ẹsẹ̀ hàn?",
+    "Rárá. Fún ìlànà àkókò àti ipa ọ̀nà, ṣàyẹ̀wò lọ́dọ̀ ilé-iṣẹ́ ọkọ̀ ìbílẹ̀."
+   ],
+   [
+    "Ṣé ibùdókọ̀ kan kò sí níbẹ̀?",
+    "Ó ṣeé ṣe: dátà OpenStreetMap kò pé. O lè fi kún un lórí máàpù."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "bus_stop": "ibùdókọ̀ bọ́ọ̀sì tàbí trolleybus",
+  "tram_stop": "ibùdókọ̀ tramu",
+  "bus_station": "ibùdó bọ́ọ̀sì",
+  "station": "ibùdó metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Pẹ̀lú ibi ààbò",
+  "bench": "🪑 Pẹ̀lú ìjókòó",
+  "wheel": "♿ Ó ṣeé dé"
+ }
+}

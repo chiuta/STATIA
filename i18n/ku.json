@@ -1,0 +1,60 @@
+{
+ "tagline": "rawestgeha herî nêzîk li ku ye",
+ "singular": "Rawestgeh",
+ "fields": {
+  "highway": "Cure",
+  "railway": "Cure",
+  "amenity": "Cure",
+  "route_ref": "Xet (li gorî OSM)",
+  "shelter": "Stargeh",
+  "bench": "Kursiya dirêj",
+  "tactile_paving": "Rêya hestyarî ya erdê",
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Her tişt baş e",
+  "closed": "🚧 Hatiye rawestandin an guheztin",
+  "gone": "❓ Wenda bûye"
+ },
+ "landing": {
+  "headline": "Rawestgeh li ku ye?",
+  "lead": "Rawestgehên otobus, trolleybus, tramway û metroyê li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin.",
+  "cards": [
+   [
+    "⛱️",
+    "Stargeh û kursî",
+    "Parzûnên ji bo rawestgehên bi stargeh, kursî an gihîştina bi kursiya bi teker, li cihên nîşankirî."
+   ],
+   [
+    "🚧",
+    "Rawestgeh hatiye guheztin?",
+    "Bi tikandinekê ragihîne ku rawestgehek hatiye rawestandin, guheztin an wenda bûye."
+   ]
+  ],
+  "faq": [
+   [
+    "Demjimêran an hatinên zindî nîşan dide?",
+    "Na. Ji bo demjimêr û rêgehan, bi operatorê veguhestinê yê herêmî re kontrol bike."
+   ],
+   [
+    "Rawestgehek kêm e?",
+    "Dibe: daneyên OpenStreetMap ne temam in. Tu dikarî wê li ser nexşeyê zêde bikî."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "bus_stop": "rawestgeha otobus an trolleybusê",
+  "tram_stop": "rawestgeha tramwayê",
+  "bus_station": "termînala otobusan",
+  "station": "stasyona metroyê"
+ },
+ "filters": {
+  "shelter": "⛱️ Bi stargeh",
+  "bench": "🪑 Bi kursî",
+  "wheel": "♿ Gihîştbar"
+ }
+}

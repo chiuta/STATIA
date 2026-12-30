@@ -1,0 +1,60 @@
+{
+ "tagline": "non dagoen geltoki hurbilena",
+ "singular": "Geralekua",
+ "fields": {
+  "highway": "Mota",
+  "railway": "Mota",
+  "amenity": "Mota",
+  "route_ref": "Lineak (OSMren arabera)",
+  "shelter": "Markesina",
+  "bench": "Bankua",
+  "tactile_paving": "Zoladura podotaktila",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "operator": "Operadorea"
+ },
+ "reports": {
+  "ok": "✅ Dena ondo",
+  "closed": "🚧 Bertan behera edo lekuz aldatuta",
+  "gone": "❓ Desagertuta"
+ },
+ "landing": {
+  "headline": "Non dago geltokia?",
+  "lead": "Errumaniako autobus, trolebus, tranbia eta metro geltokiak, OpenStreetMap-en etiketatutakoak.",
+  "cards": [
+   [
+    "⛱️",
+    "Markesina eta bankua",
+    "Markesina, bankua edo gurpil-aulkiarentzako sarbidea duten geltokien iragazkiak, etiketatuta dagoenean."
+   ],
+   [
+    "🚧",
+    "Geltokia lekuz aldatu da?",
+    "Jakinarazi sakatze bakarrarekin geltoki bat bertan behera, lekuz aldatuta edo desagertuta dagoela."
+   ]
+  ],
+  "faq": [
+   [
+    "Ordutegiak edo zuzeneko iritsierak erakusten ditu?",
+    "Ez. Ordutegiak eta ibilbideak jakiteko, galdetu tokiko garraio-operadoreari."
+   ],
+   [
+    "Geltokiren bat falta da?",
+    "Baliteke: OpenStreetMap-en datuak osatu gabe daude. Mapan gehi dezakezu."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "bus_stop": "autobus edo trolebus geltokia",
+  "tram_stop": "tranbia-geltokia",
+  "bus_station": "autobus-geltokia",
+  "station": "metro-geltokia"
+ },
+ "filters": {
+  "shelter": "⛱️ Markesinarekin",
+  "bench": "🪑 Bankuarekin",
+  "wheel": "♿ Irisgarria"
+ }
+}

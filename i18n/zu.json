@@ -1,0 +1,60 @@
+{
+ "tagline": "lapho kunesitobhi esiseduze khona",
+ "singular": "Indawo yokuma",
+ "fields": {
+  "highway": "Uhlobo",
+  "railway": "Uhlobo",
+  "amenity": "Uhlobo",
+  "route_ref": "Imigqa (ngokwe-OSM)",
+  "shelter": "Ithala lokukhosela",
+  "bench": "Ibhentshi",
+  "tactile_paving": "Amathayili okuthinta",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "operator": "Umsebenzisi ophethe"
+ },
+ "reports": {
+  "ok": "✅ Konke kulungile",
+  "closed": "🚧 Simisiwe noma sisusiwe",
+  "gone": "❓ Akusekho"
+ },
+ "landing": {
+  "headline": "Sikuphi isitobhi?",
+  "lead": "Izitobhi zamabhasi, ama-trolleybus, ama-tram ne-metro eRomania, njengoba kumakiwe ku-OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Ithala nebhentshi",
+    "Izihlungi zezitobhi ezinethala, ibhentshi noma ukufinyeleleka ngesihlalo sabakhubazekile, lapho kumakiwe khona."
+   ],
+   [
+    "🚧",
+    "Isitobhi sisusiwe?",
+    "Bika ngokuthepha kanye ukuthi isitobhi simisiwe, sisusiwe noma asisekho."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ibonisa izikhathi noma ukufika ngesikhathi sangempela?",
+    "Cha. Ngezikhathi nemizila, buza inkampani yezokuthutha yendawo."
+   ],
+   [
+    "Ingabe kukhona isitobhi esishodayo?",
+    "Kungenzeka: idatha ye-OpenStreetMap ayiphelele. Ungasingeza emephini."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "bus_stop": "isitobhi sebhasi noma se-trolleybus",
+  "tram_stop": "isitobhi se-tram",
+  "bus_station": "isiteshi samabhasi",
+  "station": "isiteshi se-metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Sinethala",
+  "bench": "🪑 Sinebhentshi",
+  "wheel": "♿ Iyafinyeleleka"
+ }
+}

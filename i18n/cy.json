@@ -1,0 +1,60 @@
+{
+ "tagline": "ble mae'r arhosfan agosaf",
+ "singular": "Man aros",
+ "fields": {
+  "highway": "Math",
+  "railway": "Math",
+  "amenity": "Math",
+  "route_ref": "Llinellau (yn ôl OSM)",
+  "shelter": "Lloches",
+  "bench": "Mainc",
+  "tactile_paving": "Palmant botymog",
+  "wheelchair": "Mynediad i gadair olwyn",
+  "operator": "Gweithredwr"
+ },
+ "reports": {
+  "ok": "✅ Popeth yn iawn",
+  "closed": "🚧 Wedi'i atal neu ei symud",
+  "gone": "❓ Wedi mynd"
+ },
+ "landing": {
+  "headline": "Ble mae'r arhosfan?",
+  "lead": "Arosfannau bws, bws troli, tram a metro yn Rwmania, fel y'u tagiwyd yn OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Lloches a mainc",
+    "Hidlyddion ar gyfer arosfannau â lloches, mainc neu fynediad i gadair olwyn, lle maent wedi'u tagio."
+   ],
+   [
+    "🚧",
+    "Arhosfan wedi symud?",
+    "Rhowch wybod ag un tap fod arhosfan wedi'i hatal, wedi symud neu wedi mynd."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'n dangos amserlenni neu amseroedd cyrraedd byw?",
+    "Nac ydy. Am amserlenni a llwybrau, holwch y cwmni trafnidiaeth lleol."
+   ],
+   [
+    "Oes arhosfan ar goll?",
+    "O bosibl: mae data OpenStreetMap yn anghyflawn. Gallwch ei hychwanegu ar y map."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "bus_stop": "arhosfan bws neu fws troli",
+  "tram_stop": "arhosfan tram",
+  "bus_station": "gorsaf fysiau",
+  "station": "gorsaf metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Â lloches",
+  "bench": "🪑 Â mainc",
+  "wheel": "♿ Hygyrch"
+ }
+}

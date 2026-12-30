@@ -1,0 +1,60 @@
+{
+ "tagline": "eng yaqin bekat qayerda",
+ "singular": "Toʻxtash joyi",
+ "fields": {
+  "highway": "Turi",
+  "railway": "Turi",
+  "amenity": "Turi",
+  "route_ref": "Yoʻnalishlar (OSM boʻyicha)",
+  "shelter": "Bekat pavilyoni",
+  "bench": "Oʻrindiq",
+  "tactile_paving": "Taktil yoʻlak",
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Hammasi joyida",
+  "closed": "🚧 Toʻxtatilgan yoki koʻchirilgan",
+  "gone": "❓ Yoʻq boʻlgan"
+ },
+ "landing": {
+  "headline": "Bekat qayerda?",
+  "lead": "Ruminiyadagi avtobus, trolleybus, tramvay va metro bekatlari, OpenStreetMapʼda belgilangani boʻyicha.",
+  "cards": [
+   [
+    "⛱️",
+    "Pavilyon va oʻrindiq",
+    "Belgilangan joylarda pavilyon, oʻrindiq yoki aravachada kirish imkoni bor bekatlar filtri."
+   ],
+   [
+    "🚧",
+    "Bekat koʻchirilganmi?",
+    "Bekat toʻxtatilgani, koʻchirilgani yoki yoʻq boʻlganini bir bosishda xabar qiling."
+   ]
+  ],
+  "faq": [
+   [
+    "Jadval yoki jonli kelish vaqtlari koʻrsatiladimi?",
+    "Yoʻq. Jadval va yoʻnalishlarni mahalliy transport operatoridan aniqlang."
+   ],
+   [
+    "Biror bekat yetishmayaptimi?",
+    "Boʻlishi mumkin: OpenStreetMap maʼlumotlari toʻliq emas. Uni xaritaga qoʻshishingiz mumkin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "bus_stop": "avtobus yoki trolleybus bekati",
+  "tram_stop": "tramvay bekati",
+  "bus_station": "avtovokzal",
+  "station": "metro stansiyasi"
+ },
+ "filters": {
+  "shelter": "⛱️ Pavilyonli",
+  "bench": "🪑 Oʻrindiqli",
+  "wheel": "♿ Qulay kirish"
+ }
+}

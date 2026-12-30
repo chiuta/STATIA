@@ -1,0 +1,60 @@
+{
+ "tagline": "wou déi noost Haltestell ass",
+ "singular": "Stellplaz",
+ "fields": {
+  "highway": "Typ",
+  "railway": "Typ",
+  "amenity": "Typ",
+  "route_ref": "Linnen (no OSM)",
+  "shelter": "Ënnerstand",
+  "bench": "Bänk",
+  "tactile_paving": "Leetsystem um Buedem",
+  "wheelchair": "Zougang mam Rollstull",
+  "operator": "Bedreiwer"
+ },
+ "reports": {
+  "ok": "✅ Alles an der Rei",
+  "closed": "🚧 Suspendéiert oder verluecht",
+  "gone": "❓ Fort"
+ },
+ "landing": {
+  "headline": "Wou ass d'Haltestell?",
+  "lead": "Bus-, Trolleybus-, Tram- a Metroshaltestellen a Rumänien, wéi an OpenStreetMap agedroen.",
+  "cards": [
+   [
+    "⛱️",
+    "Ënnerstand a Bänk",
+    "Filtere fir Haltestellen mat Ënnerstand, Bänk oder Zougang mam Rollstull, wou agedroen."
+   ],
+   [
+    "🚧",
+    "Haltestell verluecht?",
+    "Mellt mat engem Tipp, datt eng Haltestell suspendéiert, verluecht oder fort ass."
+   ]
+  ],
+  "faq": [
+   [
+    "Weist se Fuerpläng oder Ukunften a Echtzäit?",
+    "Nee. Fir Fuerpläng a Strecke frot beim lokale Verkéiersbedriff no."
+   ],
+   [
+    "Feelt eng Haltestell?",
+    "Méiglecherweis: d'Date vun OpenStreetMap sinn onvollstänneg. Dir kënnt se op der Kaart derbäisetzen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "bus_stop": "Bus- oder Trolleybushaltestell",
+  "tram_stop": "Tramshaltestell",
+  "bus_station": "Busgare",
+  "station": "Metrosstatioun"
+ },
+ "filters": {
+  "shelter": "⛱️ Mat Ënnerstand",
+  "bench": "🪑 Mat Bänk",
+  "wheel": "♿ Zougänglech"
+ }
+}

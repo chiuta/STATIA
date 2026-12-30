@@ -1,0 +1,60 @@
+{
+ "tagline": "meesha joogsiga ugu dhow",
+ "singular": "Joogsi",
+ "fields": {
+  "highway": "Nooca",
+  "railway": "Nooca",
+  "amenity": "Nooca",
+  "route_ref": "Khadadka (sida OSM)",
+  "shelter": "Hoy (dabool)",
+  "bench": "Kursi dadweyne",
+  "tactile_paving": "Sagxad taabasho leh (tilmaamaha indhoolaha)",
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "operator": "Hawlwadeenka"
+ },
+ "reports": {
+  "ok": "✅ Wax walba waa fiican yihiin",
+  "closed": "🚧 La joojiyay ama la raray",
+  "gone": "❓ Ma joogo"
+ },
+ "landing": {
+  "headline": "Xaggee yahay joogsigu?",
+  "lead": "Joogsiyada baska, trolleybus-ka, taraamka iyo metro-ga ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Hoy iyo kursi",
+    "Shaandhooyin joogsiyada leh hoy, kursi ama gelitaanka kursiga curyaanka, meesha lagu calaamadiyay."
+   ],
+   [
+    "🚧",
+    "Joogsigii ma la raray?",
+    "Hal taabasho ku soo sheeg in joogsi la joojiyay, la raray ama uusan jirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Ma muujisaa jadwallo ama imaatinka tooska ah?",
+    "Maya. Jadwallada iyo waddooyinka, ka hubi hawlwadeenka gaadiidka deegaanka."
+   ],
+   [
+    "Joogsi ma maqan yahay?",
+    "Waa suurtagal: xogta OpenStreetMap ma dhammaystirna. Khariidadda ayaad ku dari kartaa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "bus_stop": "joogsi bas ama trolleybus",
+  "tram_stop": "joogsi taraam",
+  "bus_station": "saldhigga basaska",
+  "station": "saldhig metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Leh hoy",
+  "bench": "🪑 Leh kursi",
+  "wheel": "♿ Waa la geli karaa"
+ }
+}
