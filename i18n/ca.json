@@ -1,0 +1,60 @@
+{
+ "tagline": "on és la parada més propera",
+ "singular": "Parada",
+ "fields": {
+  "highway": "Tipus",
+  "railway": "Tipus",
+  "amenity": "Tipus",
+  "route_ref": "Línies (segons OSM)",
+  "shelter": "Marquesina",
+  "bench": "Banc",
+  "tactile_paving": "Paviment tàctil",
+  "wheelchair": "Accés amb cadira de rodes",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Tot bé",
+  "closed": "🚧 Suspesa o traslladada",
+  "gone": "❓ Desaparegut"
+ },
+ "landing": {
+  "headline": "On és la parada?",
+  "lead": "Parades d'autobús, troleibús, tramvia i metro a Romania, tal com estan marcades a OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Marquesina i banc",
+    "Filtres per a parades amb marquesina, banc o accés amb cadira, on estigui marcat."
+   ],
+   [
+    "🚧",
+    "Parada traslladada?",
+    "Informeu amb un toc que està suspesa, s'ha mogut o ha desaparegut."
+   ]
+  ],
+  "faq": [
+   [
+    "Es mostren horaris o arribades en directe?",
+    "No. Consulteu horaris i rutes a l'empresa de transport local."
+   ],
+   [
+    "Hi falta alguna parada?",
+    "És possible: les dades d'OpenStreetMap són incompletes. La podeu afegir al mapa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "bus_stop": "parada d'autobús o troleibús",
+  "tram_stop": "parada de tramvia",
+  "bus_station": "estació d'autobusos",
+  "station": "estació de metro"
+ },
+ "filters": {
+  "shelter": "⛱️ Amb marquesina",
+  "bench": "🪑 Amb banc",
+  "wheel": "♿ Accessible"
+ }
+}
