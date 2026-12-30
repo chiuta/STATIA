@@ -1,0 +1,60 @@
+{
+ "tagline": "kur artimiausia stotelė",
+ "singular": "Sustojimo vieta",
+ "fields": {
+  "highway": "Tipas",
+  "railway": "Tipas",
+  "amenity": "Tipas",
+  "route_ref": "Maršrutai (pagal OSM)",
+  "shelter": "Paviljonas",
+  "bench": "Suoliukas",
+  "tactile_paving": "Liečiamosios juostos",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "operator": "Operatorius"
+ },
+ "reports": {
+  "ok": "✅ Viskas gerai",
+  "closed": "🚧 Panaikinta ar perkelta",
+  "gone": "❓ Dingusi"
+ },
+ "landing": {
+  "headline": "Kur stotelė?",
+  "lead": "Autobusų, troleibusų, tramvajų ir metro stotelės Rumunijoje pagal OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Paviljonas ir suoliukas",
+    "Stotelių su paviljonu, suoliuku ar prieiga vežimėliui filtrai, kur pažymėta."
+   ],
+   [
+    "🚧",
+    "Stotelė perkelta?",
+    "Vienu bakstelėjimu praneškite, kad stotelė panaikinta, perkelta ar dingo."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar rodomi tvarkaraščiai ar atvykimo laikai?",
+    "Ne. Laikus ir maršrutus tikrinkite pas vietos vežėją."
+   ],
+   [
+    "Trūksta stotelės?",
+    "Galbūt: OpenStreetMap duomenys nepilni. Galite ją pridėti žemėlapyje."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "bus_stop": "autobusų ar troleibusų stotelė",
+  "tram_stop": "tramvajaus stotelė",
+  "bus_station": "autobusų stotis",
+  "station": "metro stotis"
+ },
+ "filters": {
+  "shelter": "⛱️ Su paviljonu",
+  "bench": "🪑 Su suoliuku",
+  "wheel": "♿ Pritaikyta"
+ }
+}

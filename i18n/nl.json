@@ -1,0 +1,60 @@
+{
+ "tagline": "waar de dichtstbijzijnde halte is",
+ "singular": "Overnachtingsplek",
+ "fields": {
+  "highway": "Type",
+  "railway": "Type",
+  "amenity": "Type",
+  "route_ref": "Lijnen (volgens OSM)",
+  "shelter": "Abri",
+  "bench": "Bankje",
+  "tactile_paving": "Geleidelijnen",
+  "wheelchair": "Rolstoeltoegang",
+  "operator": "Exploitant"
+ },
+ "reports": {
+  "ok": "✅ Alles in orde",
+  "closed": "🚧 Vervallen of verplaatst",
+  "gone": "❓ Verdwenen"
+ },
+ "landing": {
+  "headline": "Waar is de halte?",
+  "lead": "Bus-, trolleybus-, tram- en metrohaltes in Roemenië uit OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Abri en bankje",
+    "Filters voor haltes met abri, bankje of rolstoeltoegang, waar vastgelegd."
+   ],
+   [
+    "🚧",
+    "Halte verplaatst?",
+    "Meld met één tik dat een halte vervallen, verplaatst of verdwenen is."
+   ]
+  ],
+  "faq": [
+   [
+    "Zie je dienstregelingen of actuele tijden?",
+    "Nee. Kijk voor tijden en routes bij de lokale vervoerder."
+   ],
+   [
+    "Ontbreekt er een halte?",
+    "Mogelijk: de gegevens van OpenStreetMap zijn onvolledig. Je kunt ze op de kaart toevoegen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "bus_stop": "bus- of trolleybushalte",
+  "tram_stop": "tramhalte",
+  "bus_station": "busstation",
+  "station": "metrostation"
+ },
+ "filters": {
+  "shelter": "⛱️ Met abri",
+  "bench": "🪑 Met bankje",
+  "wheel": "♿ Toegankelijk"
+ }
+}

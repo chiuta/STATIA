@@ -1,0 +1,60 @@
+{
+ "tagline": "cá bhfuil an stad is gaire",
+ "singular": "Stad",
+ "fields": {
+  "highway": "Cineál",
+  "railway": "Cineál",
+  "amenity": "Cineál",
+  "route_ref": "Bealaí (de réir OSM)",
+  "shelter": "Foscadán",
+  "bench": "Binse",
+  "tactile_paving": "Pábháil thadhaill",
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "operator": "Oibreoir"
+ },
+ "reports": {
+  "ok": "✅ Gach rud ceart",
+  "closed": "🚧 Ar fionraí nó bogtha",
+  "gone": "❓ Imithe"
+ },
+ "landing": {
+  "headline": "Cá bhfuil an stad?",
+  "lead": "Stadanna bus, tralaí, tram agus meitreo sa Rómáin, mar atá in OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Foscadán agus binse",
+    "Scagairí do stadanna le foscadán, binse nó rochtain do chathaoir rothaí, áit a bhfuil siad marcáilte."
+   ],
+   [
+    "🚧",
+    "Stad bogtha?",
+    "Tuairiscigh le tapáil amháin go bhfuil stad ar fionraí, bogtha nó imithe."
+   ]
+  ],
+  "faq": [
+   [
+    "An dtaispeánann sí amchláir nó amanna beo?",
+    "Ní thaispeánann. Le haghaidh amchlár agus bealaí, seiceáil leis an oibreoir áitiúil."
+   ],
+   [
+    "An bhfuil stad ar iarraidh?",
+    "B’fhéidir: tá sonraí OpenStreetMap neamhiomlán. Is féidir é a chur ar an léarscáil."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "bus_stop": "stad bus nó tralaí",
+  "tram_stop": "stad tram",
+  "bus_station": "busáras",
+  "station": "stáisiún meitreo"
+ },
+ "filters": {
+  "shelter": "⛱️ Le foscadán",
+  "bench": "🪑 Le binse",
+  "wheel": "♿ Inrochtana"
+ }
+}

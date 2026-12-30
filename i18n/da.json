@@ -1,0 +1,60 @@
+{
+ "tagline": "hvor det nærmeste stoppested er",
+ "singular": "Overnatningssted",
+ "fields": {
+  "highway": "Type",
+  "railway": "Type",
+  "amenity": "Type",
+  "route_ref": "Linjer (ifølge OSM)",
+  "shelter": "Læskur",
+  "bench": "Bænk",
+  "tactile_paving": "Ledelinjer",
+  "wheelchair": "Kørestolsadgang",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Alt i orden",
+  "closed": "🚧 Indstillet eller flyttet",
+  "gone": "❓ Væk"
+ },
+ "landing": {
+  "headline": "Hvor er stoppestedet?",
+  "lead": "Stoppesteder for bus, trolleybus, sporvogn og metro i Rumænien, som registreret i OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Læskur og bænk",
+    "Filtre for stoppesteder med læskur, bænk eller kørestolsadgang, hvor det er registreret."
+   ],
+   [
+    "🚧",
+    "Stoppested flyttet?",
+    "Indberet med ét tryk, at et stoppested er indstillet, flyttet eller væk."
+   ]
+  ],
+  "faq": [
+   [
+    "Vises køreplaner eller realtid?",
+    "Nej. Tjek køreplaner og ruter hos det lokale trafikselskab."
+   ],
+   [
+    "Mangler der et stoppested?",
+    "Muligvis: OpenStreetMaps data er ufuldstændige. Du kan tilføje det på kortet."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "bus_stop": "bus- eller trolleybusstop",
+  "tram_stop": "sporvognsstop",
+  "bus_station": "busterminal",
+  "station": "metrostation"
+ },
+ "filters": {
+  "shelter": "⛱️ Med læskur",
+  "bench": "🪑 Med bænk",
+  "wheel": "♿ Tilgængelig"
+ }
+}

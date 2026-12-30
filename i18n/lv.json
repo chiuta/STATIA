@@ -1,0 +1,60 @@
+{
+ "tagline": "kur ir tuvākā pietura",
+ "singular": "Pieturvieta",
+ "fields": {
+  "highway": "Tips",
+  "railway": "Tips",
+  "amenity": "Tips",
+  "route_ref": "Maršruti (pēc OSM)",
+  "shelter": "Nojume",
+  "bench": "Soliņš",
+  "tactile_paving": "Taktilās joslas",
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "operator": "Apsaimniekotājs"
+ },
+ "reports": {
+  "ok": "✅ Viss kārtībā",
+  "closed": "🚧 Atcelta vai pārcelta",
+  "gone": "❓ Pazudis"
+ },
+ "landing": {
+  "headline": "Kur ir pietura?",
+  "lead": "Autobusu, trolejbusu, tramvaju un metro pieturas Rumānijā pēc OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Nojume un soliņš",
+    "Filtri pieturām ar nojumi, soliņu vai piekļuvi ratiņkrēslā, ja atzīmēts."
+   ],
+   [
+    "🚧",
+    "Pietura pārcelta?",
+    "Ar vienu pieskārienu ziņo, ka pietura ir atcelta, pārcelta vai pazudusi."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai rāda sarakstus vai reāllaiku?",
+    "Nē. Laikus un maršrutus noskaidro pie vietējā pārvadātāja."
+   ],
+   [
+    "Vai trūkst kāda pietura?",
+    "Iespējams: OpenStreetMap dati nav pilnīgi. Vari to pievienot kartē."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "bus_stop": "autobusa vai trolejbusa pietura",
+  "tram_stop": "tramvaja pietura",
+  "bus_station": "autoosta",
+  "station": "metro stacija"
+ },
+ "filters": {
+  "shelter": "⛱️ Ar nojumi",
+  "bench": "🪑 Ar soliņu",
+  "wheel": "♿ Pieejams"
+ }
+}

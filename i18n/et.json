@@ -1,0 +1,60 @@
+{
+ "tagline": "kus on lähim peatus",
+ "singular": "Peatuspaik",
+ "fields": {
+  "highway": "Tüüp",
+  "railway": "Tüüp",
+  "amenity": "Tüüp",
+  "route_ref": "Liinid (OSM-i järgi)",
+  "shelter": "Ootekoda",
+  "bench": "Pink",
+  "tactile_paving": "Reljeefsed juhtteed",
+  "wheelchair": "Ratastooliga ligipääs",
+  "operator": "Haldaja"
+ },
+ "reports": {
+  "ok": "✅ Kõik korras",
+  "closed": "🚧 Ajutiselt suletud või viidud",
+  "gone": "❓ Kadunud"
+ },
+ "landing": {
+  "headline": "Kus on peatus?",
+  "lead": "Rumeenia bussi-, trolli-, trammi- ja metroopeatused OpenStreetMapi järgi.",
+  "cards": [
+   [
+    "⛱️",
+    "Ootekoda ja pink",
+    "Filtrid ootekoja, pingi või ratastooliga ligipääsuga peatustele, kui märgitud."
+   ],
+   [
+    "🚧",
+    "Peatus viidud mujale?",
+    "Teata ühe puudutusega, et peatus on suletud, viidud või kadunud."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas näitab sõiduplaane või reaalaega?",
+    "Ei. Aegu ja liine vaata kohaliku vedaja juurest."
+   ],
+   [
+    "Kas mõni peatus puudub?",
+    "Võimalik: OpenStreetMapi andmed on puudulikud. Saad selle kaardile lisada."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "bus_stop": "bussi- või trollipeatus",
+  "tram_stop": "trammipeatus",
+  "bus_station": "bussijaam",
+  "station": "metroojaam"
+ },
+ "filters": {
+  "shelter": "⛱️ Ootekojaga",
+  "bench": "🪑 Pingiga",
+  "wheel": "♿ Ligipääsetav"
+ }
+}

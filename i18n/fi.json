@@ -1,0 +1,60 @@
+{
+ "tagline": "missä lähin pysäkki on",
+ "singular": "Pysähdyspaikka",
+ "fields": {
+  "highway": "Tyyppi",
+  "railway": "Tyyppi",
+  "amenity": "Tyyppi",
+  "route_ref": "Linjat (OSM:n mukaan)",
+  "shelter": "Katos",
+  "bench": "Penkki",
+  "tactile_paving": "Opaslaatat",
+  "wheelchair": "Esteetön pyörätuolilla",
+  "operator": "Ylläpitäjä"
+ },
+ "reports": {
+  "ok": "✅ Kaikki kunnossa",
+  "closed": "🚧 Pois käytöstä tai siirretty",
+  "gone": "❓ Kadonnut"
+ },
+ "landing": {
+  "headline": "Missä pysäkki on?",
+  "lead": "Romanian bussi-, johdinauto-, raitiovaunu- ja metropysäkit OpenStreetMapin mukaan.",
+  "cards": [
+   [
+    "⛱️",
+    "Katos ja penkki",
+    "Suodattimet katokselle, penkille ja esteettömyydelle, jos merkitty."
+   ],
+   [
+    "🚧",
+    "Onko pysäkki siirretty?",
+    "Ilmoita yhdellä napautuksella, että pysäkki on pois käytöstä, siirretty tai kadonnut."
+   ]
+  ],
+  "faq": [
+   [
+    "Näkyvätkö aikataulut tai reaaliaikaiset tiedot?",
+    "Ei. Tarkista ajat ja reitit paikalliselta liikennöitsijältä."
+   ],
+   [
+    "Puuttuuko pysäkki?",
+    "Mahdollisesti: OpenStreetMapin tiedot ovat puutteelliset. Voit lisätä sen kartalle."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "bus_stop": "bussi- tai johdinautopysäkki",
+  "tram_stop": "raitiovaunupysäkki",
+  "bus_station": "linja-autoasema",
+  "station": "metroasema"
+ },
+ "filters": {
+  "shelter": "⛱️ Katoksellinen",
+  "bench": "🪑 Penkillinen",
+  "wheel": "♿ Esteetön"
+ }
+}

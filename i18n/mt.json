@@ -1,0 +1,60 @@
+{
+ "tagline": "fejn hi l-eqreb waqfa",
+ "singular": "Waqfa",
+ "fields": {
+  "highway": "Tip",
+  "railway": "Tip",
+  "amenity": "Tip",
+  "route_ref": "Rotot (skont OSM)",
+  "shelter": "Kenn",
+  "bench": "Bank",
+  "tactile_paving": "Art tattili",
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "operator": "Operatur"
+ },
+ "reports": {
+  "ok": "✅ Kollox sew",
+  "closed": "🚧 Sospiża jew imċaqalqa",
+  "gone": "❓ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Fejn hi l-waqfa?",
+  "lead": "Waqfiet tal-karozzi tal-linja, trolleybus, tramm u metro fir-Rumanija, kif immarkati f’OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Kenn u bank",
+    "Filtri għal waqfiet b’kenn, bank jew aċċess bis-siġġu tar-roti, fejn immarkati."
+   ],
+   [
+    "🚧",
+    "Waqfa mċaqalqa?",
+    "Irrapporta b’tektika waħda li waqfa hi sospiża, imċaqalqa jew sparixxiet."
+   ]
+  ],
+  "faq": [
+   [
+    "Turi orarji jew ħinijiet diretti?",
+    "Le. Għall-orarji u r-rotot, iċċekkja mal-operatur lokali."
+   ],
+   [
+    "Hemm waqfa nieqsa?",
+    "Possibbli: id-data ta’ OpenStreetMap mhix kompluta. Tista’ żżidha fuq il-mappa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "bus_stop": "waqfa tal-karozza tal-linja jew trolleybus",
+  "tram_stop": "waqfa tat-tramm",
+  "bus_station": "terminus tal-karozzi tal-linja",
+  "station": "stazzjon tal-metro"
+ },
+ "filters": {
+  "shelter": "⛱️ B’kenn",
+  "bench": "🪑 B’bank",
+  "wheel": "♿ Aċċessibbli"
+ }
+}

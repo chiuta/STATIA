@@ -1,0 +1,60 @@
+{
+ "tagline": "var närmaste hållplats är",
+ "singular": "Övernattningsplats",
+ "fields": {
+  "highway": "Typ",
+  "railway": "Typ",
+  "amenity": "Typ",
+  "route_ref": "Linjer (enligt OSM)",
+  "shelter": "Väderskydd",
+  "bench": "Bänk",
+  "tactile_paving": "Ledstråk",
+  "wheelchair": "Rullstolsanpassat",
+  "operator": "Operatör"
+ },
+ "reports": {
+  "ok": "✅ Allt bra",
+  "closed": "🚧 Indragen eller flyttad",
+  "gone": "❓ Borta"
+ },
+ "landing": {
+  "headline": "Var är hållplatsen?",
+  "lead": "Hållplatser för buss, trådbuss, spårvagn och tunnelbana i Rumänien från OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Väderskydd och bänk",
+    "Filter för hållplatser med väderskydd, bänk eller rullstolstillgång, där det är angivet."
+   ],
+   [
+    "🚧",
+    "Har hållplatsen flyttats?",
+    "Rapportera med ett tryck att en hållplats är indragen, flyttad eller borta."
+   ]
+  ],
+  "faq": [
+   [
+    "Visas tidtabeller eller realtid?",
+    "Nej. Kontrollera tider och linjer hos den lokala trafikoperatören."
+   ],
+   [
+    "Saknas en hållplats?",
+    "Kanske: data i OpenStreetMap är ofullständiga. Du kan lägga till den på kartan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "bus_stop": "buss- eller trådbusshållplats",
+  "tram_stop": "spårvagnshållplats",
+  "bus_station": "bussterminal",
+  "station": "tunnelbanestation"
+ },
+ "filters": {
+  "shelter": "⛱️ Med väderskydd",
+  "bench": "🪑 Med bänk",
+  "wheel": "♿ Tillgänglig"
+ }
+}

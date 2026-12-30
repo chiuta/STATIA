@@ -1,0 +1,60 @@
+{
+ "tagline": "kje je najbližje postajališče",
+ "singular": "Postanek",
+ "fields": {
+  "highway": "Vrsta",
+  "railway": "Vrsta",
+  "amenity": "Vrsta",
+  "route_ref": "Linije (po OSM)",
+  "shelter": "Nadstrešek",
+  "bench": "Klop",
+  "tactile_paving": "Talne oznake za slepe",
+  "wheelchair": "Dostop z vozičkom",
+  "operator": "Upravljavec"
+ },
+ "reports": {
+  "ok": "✅ Vse v redu",
+  "closed": "🚧 Ukinjeno ali prestavljeno",
+  "gone": "❓ Ni več"
+ },
+ "landing": {
+  "headline": "Kje je postajališče?",
+  "lead": "Postajališča avtobusov, trolejbusov, tramvajev in metroja v Romuniji po OpenStreetMap.",
+  "cards": [
+   [
+    "⛱️",
+    "Nadstrešek in klop",
+    "Filtri za postajališča z nadstreškom, klopjo ali dostopom z vozičkom, kjer je označeno."
+   ],
+   [
+    "🚧",
+    "Postajališče prestavljeno?",
+    "Z enim dotikom sporočite, da je postajališče ukinjeno, prestavljeno ali ga ni."
+   ]
+  ],
+  "faq": [
+   [
+    "Kaže vozne rede ali prihode v živo?",
+    "Ne. Urnike in proge preverite pri krajevnem prevozniku."
+   ],
+   [
+    "Manjka postajališče?",
+    "Morda: podatki OpenStreetMap niso popolni. Lahko ga dodate na zemljevid."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "bus_stop": "avtobusno ali trolejbusno postajališče",
+  "tram_stop": "tramvajsko postajališče",
+  "bus_station": "avtobusna postaja",
+  "station": "postaja metroja"
+ },
+ "filters": {
+  "shelter": "⛱️ Z nadstreškom",
+  "bench": "🪑 S klopjo",
+  "wheel": "♿ Dostopno"
+ }
+}
